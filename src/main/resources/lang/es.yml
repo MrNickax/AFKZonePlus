@@ -1,0 +1,23 @@
+# AFKZonePlus — Mensajes en español.
+# El formato sigue behavior.message-formatter-mode en config.yml (MINI_MESSAGE por defecto).
+# Placeholders: {currency} {amount} {time_remaining} {balance} {player_name}
+
+reload: '<green>Configuración recargada.</green>'
+no-permission: '<red>No tienes permiso para usar este comando.</red>'
+unknown-player: '<red>Jugador no encontrado.</red>'
+invalid-amount: '<red>Cantidad inválida.</red>'
+
+help: |-
+  <gray>AFKZonePlus - Comandos de moneda</gray>
+  <gray>/{currency} balance [jugador]</gray>
+  <gray>/{currency} add <jugador> <cantidad></gray>
+  <gray>/{currency} take <jugador> <cantidad></gray>
+
+currency-earned: '<green>+{amount} {currency}</green>'
+currency-countdown-timer: '<gray>Siguiente recompensa en {time_remaining}s.</gray>'
+currency-balance-self: '<green>Tienes {balance} {currency}.</green>'
+currency-balance-other: '<green>{player_name} tiene {balance} {currency}.</green>'
+currency-added: '<green>Has recibido {amount} {currency}.</green>'
+currency-added-other: '<green>Has añadido {amount} {currency} a {player_name}.</green>'
+currency-taken: '<red>Te han quitado {amount} {currency}.</red>'
+currency-taken-other: '<red>Has quitado {amount} {currency} a {player_name}.</red>'

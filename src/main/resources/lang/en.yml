@@ -1,0 +1,24 @@
+# AFKZonePlus — English messages.
+# Markup follows behavior.message-formatter-mode in config.yml (MINI_MESSAGE by default).
+# To add a language, copy this file to lang/<id>.yml (e.g. lang/fr.yml) and translate the values.
+# Placeholders: {currency} {amount} {time_remaining} {balance} {player_name}
+
+reload: '<green>Configuration reloaded.</green>'
+no-permission: '<red>You do not have permission to use this command.</red>'
+unknown-player: '<red>Player not found.</red>'
+invalid-amount: '<red>Invalid amount.</red>'
+
+help: |-
+  <gray>AFKZonePlus - Currency commands</gray>
+  <gray>/{currency} balance [player]</gray>
+  <gray>/{currency} add <player> <amount></gray>
+  <gray>/{currency} take <player> <amount></gray>
+
+currency-earned: '<green>+{amount} {currency}</green>'
+currency-countdown-timer: '<gray>Next reward in {time_remaining}s.</gray>'
+currency-balance-self: '<green>You have {balance} {currency}.</green>'
+currency-balance-other: '<green>{player_name} has {balance} {currency}.</green>'
+currency-added: '<green>You received {amount} {currency}.</green>'
+currency-added-other: '<green>Added {amount} {currency} to {player_name}.</green>'
+currency-taken: '<red>{amount} {currency} was taken from you.</red>'
+currency-taken-other: '<red>Took {amount} {currency} from {player_name}.</red>'

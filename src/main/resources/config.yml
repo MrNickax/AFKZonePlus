@@ -1,0 +1,90 @@
+# =====================================================
+# AFKZonePlus Configuration
+# Player-facing messages live in the lang/ folder (one file per language).
+# =====================================================
+
+afk-zone:
+  # Worlds where players earn AFK currency. A player standing in any of these worlds
+  # is rewarded on the interval below.
+  world-list:
+    - 'afk'
+
+  # Players with this permission keep earning currency even outside the AFK worlds.
+  # The action bar and sound are still only shown while they are inside an AFK world.
+  vip-permission: 'afkzoneplus.vip'
+
+reward:
+  # Seconds between each currency reward.
+  interval: 60
+
+  # Amount of currency granted each time the reward timer completes.
+  amount: 1
+
+currency:
+  # Currency identifier. This is also the in-game command name, e.g. id 'rune' -> /rune.
+  id: 'rune'
+
+language:
+  # Default language id, used when a player's client language has no matching file in lang/.
+  # Must match one of the lang/<id>.yml files (without the .yml extension).
+  default: 'en'
+
+behavior:
+  # Markup engine used to render the lang/ messages.
+  #
+  # - MINI_MESSAGE: Recommended. Gradients, hover/click, hex (<#RRGGBB>) and more.
+  #   Build messages here: https://webui.advntr.dev/
+  # - LEGACY: Traditional ampersand codes (&a, &l) plus &#RRGGBB hex.
+  # - MIXED: Accepts both legacy codes and MiniMessage tags.
+  message-formatter-mode: 'MINI_MESSAGE'
+
+sound:
+  # Whether a sound plays when a player receives a reward.
+  enabled: true
+
+  # The sound to play. See https://helpch.at/docs/1.21/org/bukkit/Sound.html
+  name: 'BLOCK_NOTE_BLOCK_BASS'
+
+  # Sound volume (0.0 to 1.0).
+  volume: 1.0
+
+  # Sound pitch (0.5 to 2.0).
+  pitch: 1.0
+
+storage:
+  # Durable backend that stores balances: file | mongo | sql
+  backend: file
+
+  # Hot cache in front of the backend: memory | redis
+  cache: memory
+
+  # Connection settings. Only the section matching the chosen backend/cache above is read;
+  # the others are ignored, so you can leave them as-is until you switch to them.
+  mongo:
+    connection-string: 'mongodb://localhost:27017'
+    database: 'afkzoneplus'
+
+  sql:
+    jdbc-url: 'jdbc:mysql://localhost:3306/afkzoneplus'
+    username: 'root'
+    password: ''
+    pool-size: 10
+
+  redis:
+    host: 'localhost'
+    port: 6379
+    password: ''
+    database: 0
+
+data:
+  # Periodic batched saving. When disabled, every change is written immediately (write-through),
+  # which is the safest option. Enable for high-traffic servers to reduce I/O.
+  write-behind:
+    enabled: false
+
+    # Seconds between background saves (only used when write-behind is enabled).
+    interval: 300
+
+# Verbose debug logging to the console (eligibility, task start/stop, every reward tick).
+# Turn this on to diagnose the reward loop, then turn it back off.
+debug: false

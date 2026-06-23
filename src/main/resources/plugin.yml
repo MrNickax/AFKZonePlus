@@ -1,0 +1,9 @@
+name: AFKZonePlus
+version: '${project.version}'
+
+main: com.nickax.aFKZonePlus.AFKZonePlus
+api-version: '1.21'
+authors: ["Nickax"]
+folia-supported: true
+depend: ["Nexus"]
+softdepend: ["PlaceholderAPI"]
