@@ -1,6 +1,6 @@
 # AFKZonePlus
 
-Reward players for staying AFK in designated worlds with a fully customizable currency —
+Reward players for staying AFK in designated worlds with a fully customizable currency,
 per-player languages, multiple storage backends and a configurable, named currency command.
 
 Players standing in an AFK world earn currency on a timer, with an action-bar countdown and
@@ -42,9 +42,9 @@ a reward sound; VIPs can keep earning anywhere.
 
 ## Configuration
 
-- `config.yml` — AFK worlds and VIP permission, reward interval & amount, currency id,
+- `config.yml` AFK worlds and VIP permission, reward interval & amount, currency id,
   formatting mode, reward sound, storage backend/cache, write-behind and debug.
-- `lang/<locale>.yml` — all player-facing messages (one file per language). Add a language by
+- `lang/<locale>.yml` all player-facing messages (one file per language). Add a language by
   copying `en.yml` to `lang/<id>.yml` and translating it.
 
 ## Commands
