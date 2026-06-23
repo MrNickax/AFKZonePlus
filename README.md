@@ -8,16 +8,16 @@ a reward sound; VIPs can keep earning anywhere.
 
 ## Features
 
-- **AFK currency rewards by world** — players earn a configurable amount on a configurable
+- **AFK currency rewards by world** players earn a configurable amount on a configurable
   interval while inside any listed AFK world.
-- **VIP earning** — a permission lets ranked players keep earning outside AFK worlds.
-- **Action-bar feedback** — live countdown to the next reward and a reward notification,
+- **VIP earning** a permission lets ranked players keep earning outside AFK worlds.
+- **Action-bar feedback** live countdown to the next reward and a reward notification,
   plus an optional reward sound.
-- **Named currency** — the currency id is also its command (e.g. `rune` → `/rune`).
-- **Per-player languages** — messages are shown in each player's own client language
+- **Named currency** the currency id is also its command (e.g. `rune` → `/rune`).
+- **Per-player languages** messages are shown in each player's own client language
   (`lang/<locale>.yml`; English & Spanish included).
 - **Modern formatting** with MiniMessage (gradients, HEX), plus Legacy and Mixed modes.
-- **Pluggable storage** — file, MongoDB or SQL backend, with an in-memory or Redis cache and
+- **Pluggable storage** file, MongoDB or SQL backend, with an in-memory or Redis cache and
   an optional write-behind policy.
 - **PlaceholderAPI** support: `%afkzoneplus_balance%`.
 - **Folia-safe** per-player reward loop.
